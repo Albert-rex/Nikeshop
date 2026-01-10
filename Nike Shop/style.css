@@ -1,0 +1,37 @@
+.slider-wrapper {
+    overflow: hidden;
+    position: relative;
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    gap: 20px;
+}
+
+.product-card {
+    min-width: 200px;
+    flex-shrink: 0;
+}
+
+
+/* Navigation buttons */
+
+.nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: black;
+    color: white;
+    padding: 12px;
+    border-radius: 50%;
+    z-index: 10;
+}
+
+.left-btn {
+    left: 0;
+}
+
+.right-btn {
+    right: 0;
+}
